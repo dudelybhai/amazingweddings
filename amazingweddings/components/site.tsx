@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { Icon, type IconName } from "@/components/icon";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { approach, articles, faqs, services, site } from "@/content/site";
@@ -117,6 +118,15 @@ export function ServiceCards({ limit }: { limit?: number }) {
     </div>
   );
 }
+const approachIcons: Record<string, IconName> = {
+  "Dream It": "dream",
+  "Plan It": "calendar",
+  "Design It": "palette",
+  "Execute It": "clipboard",
+  "Celebrate It": "confetti",
+  "Cherish It": "camera",
+};
+
 export function Approach() {
   return (
     <section className="approach section">
@@ -140,6 +150,9 @@ export function Approach() {
           {approach.map(([title, description], i) => (
             <div key={title}>
               <span className="step-number">0{i + 1}</span>
+              <span className="step-icon">
+                <Icon name={approachIcons[title]} />
+              </span>
               <h3>{title}</h3>
               <p>{description}</p>
             </div>

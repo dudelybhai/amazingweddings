@@ -1,3 +1,4 @@
+import { Icon } from "@/components/icon";
 import { ContactForm } from "@/components/contact-form";
 import { Eyebrow, PageIntro, pageMetadata } from "@/components/site";
 import { site } from "@/content/site";
@@ -27,17 +28,26 @@ export default function Contact() {
             possibilities together.
           </p>
           <div>
-            <h3>Give us a call</h3>
+            <h3>
+              <Icon name="phone" />
+              Give us a call
+            </h3>
             <a href={`tel:${site.telephone}`}>{site.phone} ↗</a>
           </div>
           <div>
-            <h3>Write to us</h3>
+            <h3>
+              <Icon name="mail" />
+              Write to us
+            </h3>
             <a className="email" href={`mailto:${site.email}`}>
               {site.email} ↗
             </a>
           </div>
           <div>
-            <h3>Find us in Chennai</h3>
+            <h3>
+              <Icon name="pin" />
+              Find us in Chennai
+            </h3>
             <address>{site.address}</address>
             <a
               className="text-link"

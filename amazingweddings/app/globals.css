@@ -450,11 +450,28 @@ address {
 }
 .step-number {
   border-top: 1px solid #a3b3a3;
-  display: block;
-  padding-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 16px;
   font-size: 11px;
   color: var(--teal);
   letter-spacing: 0.1em;
+}
+.step-icon {
+  display: grid;
+  place-items: center;
+  width: 68px;
+  height: 68px;
+  margin-top: 22px;
+  border: 1px solid #b8cbbb;
+  border-radius: 50%;
+  background: #f8faf3;
+  color: var(--teal);
+}
+.step-icon svg {
+  width: 32px;
+  height: 32px;
 }
 .steps h3 {
   font-size: 25px;
@@ -1327,5 +1344,155 @@ textarea::placeholder {
   *:after {
     transition: none !important;
     animation: none !important;
+  }
+}
+
+/* Visual cues and a form that stays comfortable with a mobile keyboard open. */
+.contact-info h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.contact-info h3 svg {
+  width: 18px;
+  height: 18px;
+}
+.form-panel,
+.form-field,
+.contact-layout > * {
+  min-width: 0;
+}
+.form-emblem {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border: 1px solid #bccdc1;
+  border-radius: 50%;
+  color: var(--teal);
+  margin-bottom: 22px;
+}
+.form-emblem svg {
+  width: 25px;
+  height: 25px;
+}
+.form-intro {
+  font-size: 13px;
+  margin: -14px 0 28px;
+}
+.form-field label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #444c42;
+  margin-bottom: 5px;
+}
+.form-field label svg {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  color: var(--teal);
+}
+.required-mark {
+  color: var(--teal);
+}
+.form-field input,
+.form-field select,
+.form-field textarea {
+  min-height: 48px;
+  scroll-margin-block: 24px;
+}
+.form-field [aria-invalid="true"] {
+  border-color: #a53d32;
+  background: #a53d3208;
+}
+.field-error {
+  color: #92352c;
+  font-size: 12px;
+  line-height: 1.5;
+  margin-top: 7px;
+}
+.form-error-summary {
+  background: #fff8f2;
+  border-left: 3px solid #a53d32;
+  padding: 12px 15px;
+  font-size: 13px;
+  color: #82362e;
+  margin-bottom: 25px;
+}
+.form-success > .form-emblem {
+  display: grid;
+  font-size: inherit;
+}
+.form-success h2 {
+  scroll-margin-block: 24px;
+}
+.form-success h2:focus {
+  outline: none;
+}
+.form-success .button {
+  margin-top: 3px;
+}
+.form-success .text-link {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 9px;
+}
+.form-panel .button {
+  min-height: 50px;
+}
+.form-panel .button svg {
+  flex-shrink: 0;
+  width: 19px;
+  height: 19px;
+}
+@media (max-width: 760px) {
+  .form-panel {
+    padding: 28px 22px;
+  }
+  .form-field input,
+  .form-field select,
+  .form-field textarea {
+    font-size: 16px;
+    line-height: 1.6;
+    padding: 13px 4px;
+    max-width: 100%;
+  }
+  .form-grid {
+    gap: 24px;
+  }
+  .form-field label {
+    font-size: 12px;
+  }
+  .form-panel .form-note {
+    font-size: 11px;
+    line-height: 1.7;
+  }
+  .form-submit,
+  .form-success .button {
+    width: 100%;
+    gap: 16px;
+    padding: 16px 20px;
+    font-size: 14px;
+  }
+  .form-success .text-link {
+    margin-top: 18px;
+  }
+  .form-success h2 {
+    font-size: 34px;
+  }
+  .menu-toggle {
+    min-height: 44px;
+    min-width: 76px;
+  }
+}
+@media (max-width: 380px) {
+  .contact-layout.container {
+    width: calc(100% - 28px);
+  }
+  .form-panel {
+    padding: 24px 18px;
   }
 }
