@@ -1,0 +1,156 @@
+[
+  [
+    "/",
+    {
+      "url": "https://www.amazingweddings.in/",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20260812153238/https://www.amazingweddings.in/",
+          "timestamp": "20260812153238"
+        }
+      }
+    }
+  ],
+  [
+    "/about/",
+    {
+      "url": "https://www.amazingweddings.in/about/",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20260606103034/https://www.amazingweddings.in/about/",
+          "timestamp": "20260606103034"
+        }
+      }
+    }
+  ],
+  [
+    "/services/",
+    {
+      "url": "https://www.amazingweddings.in/services/",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20260812143040/https://www.amazingweddings.in/services/",
+          "timestamp": "20260812143040"
+        }
+      }
+    }
+  ],
+  [
+    "/contact/",
+    {
+      "url": "https://www.amazingweddings.in/contact/",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20250714150443/https://www.amazingweddings.in/contact/",
+          "timestamp": "20250714150443"
+        }
+      }
+    }
+  ],
+  [
+    "/service/tamil-wedding/",
+    {
+      "url": "https://www.amazingweddings.in/service/tamil-wedding/",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20260606103329/https://www.amazingweddings.in/service/tamil-wedding/",
+          "timestamp": "20260606103329"
+        }
+      }
+    }
+  ],
+  [
+    "/service/muslim-wedding/",
+    {
+      "url": "https://www.amazingweddings.in/service/muslim-wedding/",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20260720072047/https://www.amazingweddings.in/service/muslim-wedding/",
+          "timestamp": "20260720072047"
+        }
+      }
+    }
+  ],
+  [
+    "/service/engagement/",
+    {
+      "url": "https://www.amazingweddings.in/service/engagement/",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20260606114345/https://www.amazingweddings.in/service/engagement/",
+          "timestamp": "20260606114345"
+        }
+      }
+    }
+  ],
+  [
+    "/service/bespoke-wedding/",
+    {
+      "url": "https://www.amazingweddings.in/service/bespoke-wedding/",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20260812152955/https://www.amazingweddings.in/service/bespoke-wedding/",
+          "timestamp": "20260812152955"
+        }
+      }
+    }
+  ],
+  [
+    "/service/destination-wedding/",
+    {
+      "url": "https://www.amazingweddings.in/service/destination-wedding/",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20260720060958/https://www.amazingweddings.in/service/destination-wedding/",
+          "timestamp": "20260720060958"
+        }
+      }
+    }
+  ],
+  [
+    "/service/luxury-wedding-planners/",
+    {
+      "url": "https://www.amazingweddings.in/service/luxury-wedding-planners/",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20260720065222/https://www.amazingweddings.in/service/luxury-wedding-planners/",
+          "timestamp": "20260720065222"
+        }
+      }
+    }
+  ],
+  [
+    "/blog/",
+    {
+      "url": "https://www.amazingweddings.in/blog/",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20260720074439/https://www.amazingweddings.in/blog/",
+          "timestamp": "20260720074439"
+        }
+      }
+    }
+  ]
+]
